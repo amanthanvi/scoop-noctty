@@ -1,16 +1,16 @@
 {
-  "version": "1.4.101",
+  "version": "1.4.102",
   "description": "noctty is a Windows terminal emulator that reuses Ghostty's terminal core under a native Win32 front end.",
   "homepage": "https://github.com/amanthanvi/noctty",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/amanthanvi/noctty/releases/download/v1.4.101/noctty-1.4.101-windows-x64-portable.zip",
-      "hash": "f26119809c74de989fed9d7b1db69596bc3bcd905b2f48e67930663deac865f3"
+      "url": "https://github.com/amanthanvi/noctty/releases/download/v1.4.102/noctty-1.4.102-windows-x64-portable.zip",
+      "hash": "032ed470ea6291ba8eadf87a1c27e856c111f62e4dddd0f1c850cef814532945"
     },
     "arm64": {
-      "url": "https://github.com/amanthanvi/noctty/releases/download/v1.4.101/noctty-1.4.101-windows-arm64-portable.zip",
-      "hash": "45d8e7ea64a9cb25e7d5733104a0700772c0755a6f0e7837652227f22d4fcaa1"
+      "url": "https://github.com/amanthanvi/noctty/releases/download/v1.4.102/noctty-1.4.102-windows-arm64-portable.zip",
+      "hash": "944143163a1eb986a17763ab198a8eadfc84f29053c0f588e8b57030812846b5"
     }
   },
   "extract_dir": "noctty",
